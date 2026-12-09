@@ -223,6 +223,7 @@ const EDITOR_GROUPS = {
         bewegungsmelder_buero: "Büro",
         bewegungsmelder_gaestezimmer: "Gästezimmer",
         bewegungsmelder_terrassenzimmer: "Terrassenzimmer",
+        bewegungsmelder_wohnbereich_eg: "Wohnbereich EG",
       },
       "Heizung, Lüftung und Entfeuchtung": {
         garage_entfeuchter: "Garage · Entfeuchter",
@@ -440,6 +441,7 @@ const BUTTON_CONFIG = {
         "bewegungsmelder_buero": "automation.beispiel_geraete_bewegungsmelder_buero",
         "bewegungsmelder_gaestezimmer": "automation.beispiel_geraete_bewegungsmelder_gaestezimmer",
         "bewegungsmelder_terrassenzimmer": "automation.beispiel_geraete_bewegungsmelder_terrassenzimmer",
+        "bewegungsmelder_wohnbereich_eg": "automation.beispiel_geraete_bewegungsmelder_wohnbereich_eg",
         "garage_entfeuchter": "switch.beispiel_geraete_garage_entfeuchter",
         "garage_lueftung": "switch.beispiel_geraete_garage_lueftung",
         "wintergarten_heizung": "switch.beispiel_geraete_wintergarten_heizung",
@@ -509,6 +511,7 @@ const BUTTON_CONFIG = {
     "[[[ return variables.entitaeten.geraete.bewegungsmelder_buero; ]]]",
     "[[[ return variables.entitaeten.geraete.bewegungsmelder_gaestezimmer; ]]]",
     "[[[ return variables.entitaeten.geraete.bewegungsmelder_terrassenzimmer; ]]]",
+    "[[[ return variables.entitaeten.geraete.bewegungsmelder_wohnbereich_eg; ]]]",
     "[[[ return variables.entitaeten.geraete.garage_entfeuchter; ]]]",
     "[[[ return variables.entitaeten.geraete.garage_lueftung; ]]]",
     "[[[ return variables.entitaeten.geraete.wintergarten_heizung; ]]]",
@@ -2526,6 +2529,11 @@ const BUTTON_CONFIG = {
                   {
                     "entity": "[[[ return variables.entitaeten.geraete.bewegungsmelder_terrassenzimmer; ]]]",
                     "name": "Bewegungsmelder Terrassenzimmer",
+                    "icon": "mdi:motion-sensor"
+                  },
+                  {
+                    "entity": "[[[ return variables.entitaeten.geraete.bewegungsmelder_wohnbereich_eg; ]]]",
+                    "name": "Bewegungsmelder Wohnbereich EG",
                     "icon": "mdi:motion-sensor"
                   },
                   {
